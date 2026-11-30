@@ -1,0 +1,13 @@
+# Ne JAMAIS versionner de secrets
+*.key
+*.pem
+cle_*
+!cle_*.pub
+client-*.conf
+wg0.conf
+.google_authenticator
+*.secret
+.env
+# fichiers temporaires
+*.swp
+.DS_Store

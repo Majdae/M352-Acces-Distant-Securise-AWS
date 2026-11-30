@@ -1,0 +1,11 @@
+# Configuration WireGuard d'un membre (Windows/Linux)
+# Modèle SANS secret. Chaque membre a sa propre clé et sa propre adresse (10.8.0.X).
+[Interface]
+PrivateKey = <CLE_PRIVEE_DU_MEMBRE>
+Address = 10.8.0.X/32
+
+[Peer]
+PublicKey = <CLE_PUBLIQUE_DU_SERVEUR>
+Endpoint = 51.21.124.22:51820
+AllowedIPs = 10.8.0.0/24, 10.0.0.0/16
+PersistentKeepalive = 25

@@ -1,0 +1,11 @@
+# /etc/wireguard/wg0.conf  (VM1 - serveur WireGuard)
+# Modèle SANS secret. Le script scripts/01-vm1-wireguard-nftables.sh génère la vraie clé.
+[Interface]
+Address = 10.8.0.1/24
+ListenPort = 51820
+PrivateKey = <CLE_PRIVEE_DU_SERVEUR>   # générée sur VM1, ne jamais la publier
+
+# Un bloc [Peer] par membre (ajouté par scripts/06-add-vpn-client.sh)
+# [Peer]
+# PublicKey = <CLE_PUBLIQUE_DU_MEMBRE>
+# AllowedIPs = 10.8.0.X/32
